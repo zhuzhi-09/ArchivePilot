@@ -73,3 +73,7 @@ open build/ArchivePilot.app --args <archive> [options]
 - [ ] 双栏模式（左边包内、右边本地目录，像 Windows 版 7-Zip FM）
 - [ ] Finder 右键菜单扩展（需另写 Finder Sync Extension）
 - [ ] 记住窗口大小 / 上次打开的目录
+
+## 许可
+
+MIT，见 [LICENSE](LICENSE)。
